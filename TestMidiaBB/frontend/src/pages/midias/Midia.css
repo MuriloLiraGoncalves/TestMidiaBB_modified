@@ -1,0 +1,32 @@
+#midia-container{
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+
+    z-index: 1;
+}
+
+#midia-main-container{
+    width: 85%;
+    
+    display: flex;
+    flex-direction: column;
+}
+
+#midia-menu-main{
+    background-color: var(--blue-bg);
+    height: auto;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+}
+
+#midia-detail-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+}
